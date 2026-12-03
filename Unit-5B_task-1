@@ -1,0 +1,20 @@
+# Parent Class
+class Father:
+
+    def father_property(self):
+        print("Father has a house")
+
+
+# Child Class
+class Son(Father):
+
+    def son_property(self):
+        print("Son has a bike")
+
+
+# Creating object
+s = Son()
+
+# Accessing parent and child methods
+s.father_property()
+s.son_property()
