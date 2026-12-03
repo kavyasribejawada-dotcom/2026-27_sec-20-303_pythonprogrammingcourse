@@ -1,0 +1,17 @@
+# Creating a user-defined module
+import types
+
+mymodule = types.ModuleType("mymodule")
+
+def add(a, b):
+    return a + b
+
+def multiply(a, b):
+    return a * b
+
+mymodule.add = add
+mymodule.multiply = multiply
+
+# Accessing module functions
+print("Addition:", mymodule.add(10, 20))
+print("Multiplication:", mymodule.multiply(5, 4))
