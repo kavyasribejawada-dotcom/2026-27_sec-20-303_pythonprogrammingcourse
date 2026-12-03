@@ -1,0 +1,26 @@
+class Student:
+
+    college = "NRI University"
+
+    # Instance Method
+    def instance_method(self):
+        print("Student Name: Kavya")
+
+    # Class Method
+    @classmethod
+    def class_method(cls):
+        print("College Name:", cls.college)
+
+    # Static Method
+    @staticmethod
+    def static_method():
+        print("Welcome to Python Programming")
+
+
+# Creating an object
+s1 = Student()
+
+# Calling methods
+s1.instance_method()
+Student.class_method()
+Student.static_method()
