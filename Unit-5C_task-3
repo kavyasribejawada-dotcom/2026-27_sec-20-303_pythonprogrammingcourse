@@ -1,0 +1,28 @@
+import types
+
+# Creating a custom package
+mypackage = types.ModuleType("mypackage")
+
+# Creating first module
+addition = types.ModuleType("addition")
+
+def add(a, b):
+    return a + b
+
+addition.add = add
+
+# Creating second module
+multiplication = types.ModuleType("multiplication")
+
+def multiply(a, b):
+    return a * b
+
+multiplication.multiply = multiply
+
+# Adding modules to package
+mypackage.addition = addition
+mypackage.multiplication = multiplication
+
+# Accessing module functions
+print("Addition:", mypackage.addition.add(10, 20))
+print("Multiplication:", mypackage.multiplication.multiply(5, 4))
