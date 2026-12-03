@@ -1,0 +1,41 @@
+# Bank Account Management System
+
+class BankAccount:
+
+    def __init__(self, name, balance):
+        self.name = name
+        self.__balance = balance
+
+    # Deposit Method
+    def deposit(self, amount):
+        self.__balance += amount
+        print("Amount Deposited:", amount)
+
+    # Withdraw Method
+    def withdraw(self, amount):
+        if amount <= self.__balance:
+            self.__balance -= amount
+            print("Amount Withdrawn:", amount)
+        else:
+            print("Insufficient Balance")
+
+    # Display Method
+    def display(self):
+        print("Account Holder:", self.name)
+        print("Account Balance:", self.__balance)
+
+
+# Creating an object
+account = BankAccount("Kavya", 5000)
+
+# Display account details
+account.display()
+
+# Deposit amount
+account.deposit(2000)
+
+# Withdraw amount
+account.withdraw(1000)
+
+# Display updated details
+account.display()
